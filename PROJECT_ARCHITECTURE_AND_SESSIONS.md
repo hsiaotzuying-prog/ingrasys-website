@@ -38,8 +38,8 @@
   - ✅ 1 套 Design System（`DESIGN.md`）與 6 個桌面版頁面（1440px）完整下載、重構與整合完成
   - ✅ 4 張高解析度圖片去重抽離、共用 CSS / JS / Tailwind 設定抽離完成
   - ✅ 本機靜態預覽伺服器驗證與 6 頁瀏覽器 QA 測試全數通過（0 Console 錯誤、0 404）
-  - ✅ 專案治理規則（`AGENTS.md`）、架構／規格變更紀錄（`docs/`）與 4 個專案 Workspace Skills（`.agents/skills/`）建立完成
-  - ⏳ **進行中**：GitHub Pages 正式上線部署（已建立 `.nojekyll`，待於 Session 2 確認部署方式與 Repository 設定）
+  - ✅ 專案治理規則（`AGENTS.md`）、架構／規格變更紀錄（`docs/`）與 5 個專案 Workspace Skills（`.agents/skills/`）建立完成
+  - ✅ **已正式上線**：GitHub Pages 託管於 `https://hsiaotzuying-prog.github.io/ingrasys-website/`（Public Repository：`https://github.com/hsiaotzuying-prog/ingrasys-website`，強制 HTTPS，全站 6 頁實測 HTTP 200 OK）
 
 ---
 
@@ -186,7 +186,7 @@ flowchart TD
     end
 
     subgraph Workspace["專案工作區 (AIProject_IngrasysWeb_Practice1)"]
-        GOV["治理與自動化層<br/>AGENTS.md / docs/CHANGELOG & SPEC<br/>.agents/skills/* (4 Skills + 2 PS1 Tools)"]
+        GOV["治理與自動化層<br/>AGENTS.md / docs/CHANGELOG & SPEC<br/>.agents/skills/* (5 Skills + 3 PS1 Tools)"]
         DOC["設計與專案文件<br/>DESIGN.md / PROJECT_ARCHITECTURE_AND_SESSIONS.md"]
         CFG["部署標記<br/>.nojekyll"]
 
@@ -215,7 +215,7 @@ flowchart TD
 
     subgraph Hosting["執行與部署層"]
         LOCAL["本機預覽伺服器<br/>PowerShell HttpListener :8765"]
-        GHP["GitHub Pages (規劃中)<br/>靜態 HTTPS 託管"]
+        GHP["GitHub Pages (已上線)<br/>hsiaotzuying-prog.github.io/ingrasys-website/"]
     end
 
     ST_DS -->|匯出規範| DOC
@@ -259,6 +259,9 @@ AIProject_IngrasysWeb_Practice1/
 │       │   └── scripts/start-preview-server.ps1
 │       ├── ingrasys-content-and-ui-update/ # Skill：文案、設計 Token、產品/新聞規格跨頁同步準則
 │       │   └── SKILL.md
+│       ├── github-pages-deploy/            # Skill：透過 gh Git Data API 免本機 Git 發布 GitHub Pages
+│       │   ├── SKILL.md
+│       │   └── scripts/deploy-github-pages.ps1
 │       └── skill-authoring-for-new-tools/  # Skill：新生成工具自動封裝為標準 Skill 的作業程序
 │           └── SKILL.md
 ├── index.html                              # 首頁（含 Vera Rubin NVL72 互動式 SVG 機櫃動畫）
@@ -439,10 +442,11 @@ flowchart LR
 
 ## 4. 部署架構、現況待辦與演進建議
 
-### 4.1 當前部署準備（GitHub Pages）
-- **靜態相容性**：全站皆為純靜態 HTML/CSS/JS/JPG，無需後端執行環境或 Build Step，所有資源引用均採用相對路徑，可直接託管於 GitHub Pages（包含子路徑 `https://<username>.github.io/<repo-name>/`）。
-- **已就緒設定**：根目錄已建立 `.nojekyll` 檔案。
-- **待辦事項**：回到 **Session 2（`3edc346b-68bb-4751-a330-b0231a5f4a9b`）** 確認 GitHub Pages 部署操作方式（透過 `winget` 安裝 Git & GitHub CLI 自動推送，或改由瀏覽器上傳）與目標 Repository。
+### 4.1 當前部署狀態（GitHub Pages — 已正式上線）
+- **正式上線網址**：`https://hsiaotzuying-prog.github.io/ingrasys-website/`（`https_enforced: true`，狀態 `built`）
+- **GitHub Repository**：`https://github.com/hsiaotzuying-prog/ingrasys-website`（Public，`main` 分支 `/` 根目錄）
+- **靜態相容性**：全站皆為純靜態 HTML/CSS/JS/JPG 並配置 `.nojekyll`，所有資源引用皆採用純相對路徑，已實測 6 個頁面與靜態資源於子路徑 `/ingrasys-website/` 皆回傳 HTTP 200 OK。
+- **後續更新方式**：使用 `.agents/skills/github-pages-deploy/scripts/deploy-github-pages.ps1` 即可透過 `gh` Git Data API 一鍵推送新版本並自動觸發 GitHub Pages 重建。
 
 ### 4.2 後續正式上線（Production）演進建議
 

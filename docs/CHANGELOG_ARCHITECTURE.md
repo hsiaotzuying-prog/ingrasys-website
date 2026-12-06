@@ -21,6 +21,26 @@
 
 ---
 
+## [2026-12-06] 完成 GitHub Pages 正式上線部署與封裝 `github-pages-deploy` Skill
+
+- **變更類型**：`Deployment` / `Tooling / Skill`
+- **關聯 Session ID**：`3edc346b-68bb-4751-a330-b0231a5f4a9b`
+- **變更摘要**：
+  透過 `winget` 安裝 GitHub CLI (`gh` 2.106.1) 並完成裝置授權登入（帳號 `hsiaotzuying-prog`），建立公開 Repository `hsiaotzuying-prog/ingrasys-website`，透過 GitHub Git Data API（免本機 `git.exe`）原子性推送全站檔案至 `main` 分支，成功啟用 **GitHub Pages**（HTTPS 強制加密）上線；並依 `AGENTS.md` 第 3 條規則將此免 Git 部署腳本封裝為第 5 個 Workspace Skill `github-pages-deploy`。
+- **架構影響**：
+  - 正式託管架構落定於 GitHub Pages（`https://hsiaotzuying-prog.github.io/ingrasys-website/`，`build_type=legacy`，來源 `main` 分支 `/` 根目錄，搭配 `.nojekyll` 停用 Jekyll）。
+  - 新增 `.agents/skills/github-pages-deploy/` Skill 與 `scripts/deploy-github-pages.ps1`，未來可直接透過 `gh api` 更新網站而無需本機安裝 Git 或 UAC 管理員權限。
+- **受影響檔案**：
+  - `.agents/skills/github-pages-deploy/SKILL.md` — 新增 GitHub Pages 免 Git 部署 Skill 指南
+  - `.agents/skills/github-pages-deploy/scripts/deploy-github-pages.ps1` — 新增可重複執行之 `gh` Git Data API 推送與 Pages 啟用腳本
+  - `AGENTS.md` — 登記 `github-pages-deploy` 至既有 Skills 索引表
+  - `docs/CHANGELOG_ARCHITECTURE.md`、`docs/SPEC_CHANGES.md`、`PROJECT_ARCHITECTURE_AND_SESSIONS.md` — 同步更新部署狀態與架構說明
+- **驗證方式與結果**：
+  - GitHub Pages 狀態確認為 `built`（`https_enforced: true`）。
+  - 實測全部 6 個正式頁面（`/`、`solutions.html`、`products.html`、`manufacturing.html`、`news.html`、`contact.html`）與核心靜態資源（`assets/js/main.js`、`assets/images/manufacturing_automation.jpg`）皆回傳 `HTTP 200 OK`。
+
+---
+
 ## [2026-12-06] 建立專案治理規則、變更紀錄體系與 4 個 Workspace Skills
 
 - **變更類型**：`Architecture` / `Tooling / Skill`

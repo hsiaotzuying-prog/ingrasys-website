@@ -48,6 +48,7 @@ description: Ingrasys 企業官網專案治理規範：強制紀錄重大架構�
 | `stitch-to-ingrasys-site` | `.agents/skills/stitch-to-ingrasys-site/SKILL.md` | 從 Google Stitch MCP 同步或匯入設計稿、Design System 與圖片去重抽離 |
 | `local-preview-and-qa` | `.agents/skills/local-preview-and-qa/SKILL.md` | 啟動本機無依賴靜態預覽伺服器並執行 6 頁瀏覽器 QA 驗證 |
 | `ingrasys-content-and-ui-update` | `.agents/skills/ingrasys-content-and-ui-update/SKILL.md` | 更新頁面文案、產品規格、新聞、表單或設計系統 Token，維持跨頁一致與設計規範 |
+| `github-pages-deploy` | `.agents/skills/github-pages-deploy/SKILL.md` | 透過 GitHub CLI (`gh`) Git Data API 免本機 Git 一鍵推送並發布／驗證 GitHub Pages |
 | `skill-authoring-for-new-tools` | `.agents/skills/skill-authoring-for-new-tools/SKILL.md` | 新生成工具、腳本或自動化流程時，將其封裝為標準 Antigravity Skill |
 
 ---

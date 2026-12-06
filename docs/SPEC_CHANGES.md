@@ -66,6 +66,23 @@
 
 ---
 
+## [2026-12-06] 確立 GitHub Pages 正式託管與 HTTPS 發布規格
+
+- **規格類別**：`Deployment`
+- **關聯 Session ID**：`3edc346b-68bb-4751-a330-b0231a5f4a9b`
+- **變更前**：網站僅於本機 PowerShell `HttpListener`（`http://127.0.0.1:8765/`）預覽，尚未建立遠端 Repository 與正式託管網址。
+- **變更後**：
+  - **託管平台**：GitHub Pages（`build_type=legacy`，來源 `main` 分支 `/` 根目錄，`.nojekyll` 啟用）
+  - **Repository**：`https://github.com/hsiaotzuying-prog/ingrasys-website`（Public，支援免費 GitHub Pages）
+  - **正式上線網址**：`https://hsiaotzuying-prog.github.io/ingrasys-website/`（`https_enforced: true`）
+  - **發布方式**：透過 `.agents/skills/github-pages-deploy/scripts/deploy-github-pages.ps1` 呼叫 `gh api` 原子性推送至 `main`
+- **變更原因**：依使用者要求以 GitHub Pages 方式正式上線（考量免費帳號限制後採用 Public Repository）。
+- **同步更新檔案**：
+  - `.agents/skills/github-pages-deploy/SKILL.md`、`.agents/skills/github-pages-deploy/scripts/deploy-github-pages.ps1`
+  - `AGENTS.md`、`docs/CHANGELOG_ARCHITECTURE.md`、`docs/SPEC_CHANGES.md`、`PROJECT_ARCHITECTURE_AND_SESSIONS.md`
+
+---
+
 ## [2026-12-06] 建立專案規格基線 v1.0（Stitch 匯入與跨頁互動契約定案）
 
 - **規格類別**：`Design Token` / `Product / Tech Spec` / `Routing / Interaction` / `Deployment`
