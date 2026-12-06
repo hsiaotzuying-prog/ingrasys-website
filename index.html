@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ingrasys 以高密度全液冷散熱工程與 L12 機櫃級系統整合實力，為超大規模資料中心提供 Vera Rubin NVL72 機櫃級 AI 超算架構。">
+  <title>Ingrasys — AI Infrastructure &amp; Vera Rubin NVL72 Rack-Scale Solutions</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;family=Red+Hat+Text:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-light-surface-container-lowest text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-[1344px] mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <!-- Brand Mark -->
+        <a href="index.html" class="inline-flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm" aria-label="Ingrasys Home">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="24" height="24" rx="2" fill="#1A1C21"></rect>
+            <rect x="7" y="7" width="4" height="14" fill="#FFFFFF"></rect>
+            <rect x="13" y="7" width="8" height="4" fill="#D92323"></rect>
+            <rect x="13" y="13" width="8" height="8" fill="#FFFFFF"></rect>
+          </svg>
+          <span class="font-headline text-title-lg text-light-on-surface tracking-tight" data-design-text-token="title-lg">INGRASYS</span>
+        </a>
+
+        <!-- Desktop Primary Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="solutions.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Solutions</a>
+          <a href="products.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Products</a>
+          <a href="manufacturing.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Manufacturing</a>
+          <a href="news.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">News</a>
+          <a href="contact.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="flex items-center gap-gutter-md">
+          <!-- COMPONENT: button-primary -->
+          <a href="contact.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-sm bg-light-primary-container text-light-on-primary-container hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">聯絡我們</span>
+          </a>
+
+          <!-- Mobile Menu Toggle -->
+          <button id="mobile-menu-btn" type="button" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="mobile-nav-drawer" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Panel -->
+      <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-lg">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-md">
+          <a href="solutions.html" class="font-label text-label-lg text-light-on-surface py-gutter-xs" data-design-text-token="label-lg">Solutions</a>
+          <a href="products.html" class="font-label text-label-lg text-light-on-surface py-gutter-xs" data-design-text-token="label-lg">Products</a>
+          <a href="manufacturing.html" class="font-label text-label-lg text-light-on-surface py-gutter-xs" data-design-text-token="label-lg">Manufacturing</a>
+          <a href="news.html" class="font-label text-label-lg text-light-on-surface py-gutter-xs" data-design-text-token="label-lg">News</a>
+          <a href="contact.html" class="font-label text-label-lg text-light-primary py-gutter-xs" data-design-text-token="label-lg">Contact / 聯絡我們</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- 1. Hero Flagship Section (Dark Carbon Black) -->
+      <section class="bg-dark-surface text-dark-on-surface border-b border-dark-outline-variant">
+        <div class="max-w-[1344px] mx-auto px-gutter-md md:px-page-margin py-section-md lg:py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Left Column: Flagship Headline, Positioning & CTAs -->
+          <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+            <!-- COMPONENT: badge-status -->
+            <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-high border border-dark-outline-variant text-dark-on-surface">
+              <span class="w-2 h-2 rounded-full bg-dark-primary-container" aria-hidden="true"></span>
+              <span class="font-mono text-mono-md text-dark-on-surface" data-design-text-token="mono-md">NEXT-GEN AI INFRASTRUCTURE</span>
+            </span>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance">
+              Vera Rubin NVL72<br>機櫃級 AI 超算架構
+            </h1>
+
+            <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Ingrasys 以高密度全液冷散熱工程與 L12 機櫃級系統整合實力，為超大規模資料中心實現極致算力密度與穩定交付。
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-with-icon -->
+              <a href="solutions.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-sm bg-dark-primary-container text-dark-on-primary-container hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">了解 Vera Rubin NVL72</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="contact.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-sm border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface hover:border-dark-outline hover:bg-dark-surface-container-high focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">聯絡我們</span>
+              </a>
+            </div>
+
+            <!-- Hero Key Telemetry Strip -->
+            <div class="w-full pt-gutter-lg mt-gutter-sm border-t border-dark-outline-variant grid grid-cols-3 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-headline-md text-dark-on-surface tabular-nums" data-design-text-token="headline-md">72x</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Rubin GPUs / 單機櫃</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-headline-md text-dark-primary tabular-nums" data-design-text-token="headline-md">260 TB/s</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">NVLink 高速互連頻寬</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-headline-md text-dark-on-surface tabular-nums" data-design-text-token="headline-md">100%</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Direct-to-Chip 液冷</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive NVIDIA Vera Rubin NVL72 Animated Rack Showcase -->
+          <div class="lg:col-span-6">
+            <div id="nvl72-showcase" class="rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+              <!-- Showcase Top Control Bar: View Switcher & Play/Pause State -->
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-md border-b border-dark-outline-variant">
+                <!-- COMPONENT: tabs-horizontal -->
+                <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+                  <div role="tablist" aria-label="Vera Rubin NVL72 視角切換" class="inline-flex flex-wrap items-center gap-gutter-xs p-gutter-xs rounded-sm bg-dark-surface-container border border-dark-outline-variant">
+                    <button role="tab" id="tab-rack" data-sim-view="rack" aria-selected="true" tabindex="0" class="px-gutter-md py-gutter-xs rounded-sm bg-dark-primary-container text-dark-on-primary-container transition-colors duration-state-change ease-state-change">
+                      <span class="font-label text-label-sm" data-design-text-token="label-sm">液冷機櫃全景</span>
+                    </button>
+                    <button role="tab" id="tab-nvlink" data-sim-view="nvlink" aria-selected="false" tabindex="-1" class="px-gutter-md py-gutter-xs rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+                      <span class="font-label text-label-sm" data-design-text-token="label-sm">NVLink 光流互連</span>
+                    </button>
+                    <button role="tab" id="tab-thermal" data-sim-view="thermal" aria-selected="false" tabindex="-1" class="px-gutter-md py-gutter-xs rounded-sm text-dark-on-surface-variant hover:text-dark-on-surface transition-colors duration-state-change ease-state-change">
+                      <span class="font-label text-label-sm" data-design-text-token="label-sm">散熱歧管拓樸</span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Simulation Playback Control -->
+                <button id="sim-toggle-btn" type="button" aria-pressed="true" aria-label="暫停或播放機櫃互連動畫" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-sm border border-dark-outline-variant bg-dark-surface-container text-dark-on-surface hover:border-dark-outline transition-colors duration-state-change">
+                  <span id="sim-toggle-icon" class="material-symbols-outlined text-title-md text-dark-primary-container" aria-hidden="true">pause</span>
+                  <span id="sim-toggle-label" class="font-mono text-mono-md text-dark-on-surface" data-design-text-token="mono-md">運行中</span>
+                </button>
+              </div>
+
+              <!-- Animated Rack SVG Stage -->
+              <div class="relative rounded bg-dark-surface border border-dark-outline-variant p-gutter-md overflow-hidden">
+                <!-- Technical Placeholder / Interactive Cue Header -->
+                <div class="flex items-center justify-between mb-gutter-sm">
+                  <span class="font-mono text-mono-md text-dark-on-surface-variant" data-design-text-token="mono-md">SIMULATION // RACK-UNIT: VERA-RUBIN-NVL72</span>
+                  <span id="sim-active-caption" class="font-mono text-mono-md text-dark-primary" data-design-text-token="mono-md">VIEW: FULL RACK + OPTICAL MESH</span>
+                </div>
+
+                <!-- Precision SVG Diagram of Vera Rubin NVL72 Liquid-Cooled Rack & Optical Flow -->
+                <svg viewBox="0 0 560 400" class="w-full h-auto block" role="img" aria-label="NVIDIA Vera Rubin NVL72 高密度液冷機櫃與高速互連光流示意動畫">
+                  <defs>
+                    <pattern id="techGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+                      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1E2025" stroke-width="1"></path>
+                    </pattern>
+                  </defs>
+                  <rect width="560" height="400" fill="url(#techGrid)"></rect>
+
+                  <!-- Outer Rack Chassis -->
+                  <rect x="130" y="20" width="300" height="360" rx="6" fill="#111318" stroke="#45474C" stroke-width="2"></rect>
+                  <rect x="142" y="32" width="276" height="336" rx="3" fill="#0C0E13" stroke="#2E3036" stroke-width="1"></rect>
+
+                  <!-- Left & Right Liquid Cooling Manifolds (Supply / Return) -->
+                  <g id="layer-thermal">
+                    <!-- Supply Manifold (Left) -->
+                    <rect x="148" y="42" width="12" height="316" rx="2" fill="#1E2025" stroke="#45474C" stroke-width="1"></rect>
+                    <line x1="154" y1="48" x2="154" y2="352" stroke="#8F9097" stroke-width="2" class="anim-coolant"></line>
+                    <!-- Return Manifold (Right) -->
+                    <rect x="400" y="42" width="12" height="316" rx="2" fill="#1E2025" stroke="#45474C" stroke-width="1"></rect>
+                    <line x1="406" y1="352" x2="406" y2="48" stroke="#D92323" stroke-width="2" class="anim-coolant"></line>
+                  </g>
+
+                  <!-- Upper Compute Trays (9x Compute Blades) -->
+                  <g id="layer-compute-upper">
+                    <rect x="170" y="44" width="220" height="14" rx="2" fill="#1E2025" stroke="#2E3036"></rect>
+                    <rect x="170" y="62" width="220" height="14" rx="2" fill="#1E2025" stroke="#2E3036"></rect>
+                    <rect x="170" y="80" width="220" height="14" rx="2" fill="#1E2025" stroke="#2E3036"></rect>
+                    <rect x="170" y="98" width="220" height="14" rx="2" fill="#1E2025" stroke="#2E3036"></rect>
+                    <rect x="170" y="116" width="220" height="14" rx="2" fill="#1E2025" stroke="#2E3036"></rect>
+                    <rect x="170" y="134" width="220" height="14" rx="2" fill="#1E2025" stroke="#2E3036"></rect>
+
+                    <!-- Active GPU Node Telemetry Indicators -->
+                    <circle cx="182" cy="51" r="2.5" fill="#D92323" class="anim-node" style="transform-box: fill-box; transform-origin: center;"></circle>
+                    <circle cx="182" cy="69" r="2.5" fill="#D92323" class="anim-node" style="animation-delay: 0.3s; transform-box: fill-box; transform-origin: center;"></circle>
+                    <circle cx="182" cy="87" r="2.5" fill="#D92323" class="anim-node" style="animation-delay: 0.6s; transform-box: fill-box; transform-origin: center;"></circle>
+                    <circle cx="182" cy="105" r="2.5" fill="#D92323" class="anim-node" style="animation-delay: 0.9s; transform-box: fill-box; transform-origin: center;"></circle>
+                    <circle cx="182" cy="123" r="2.5" fill="#D92323" class="anim-node" style="animation-delay: 1.2s; transform-box: fill-box; transform-origin: center;"></circle>
+                    <circle cx="182" cy="141" r="2.5" fill="#D92323" class="anim-node" style="animation-delay: 1.5s; transform-box: fill-box; transform-origin: center;"></circle>
+                  </g>
+
+                  <!-- Center NVLink Switch Spine (9x Switch Trays) -->
+                  <g id="layer-switch-spine">
+                    <rect x="170" y="160" width="220" height="58" rx="3" fill="#1A1C21" stroke="#D92323" stroke-width="1.5"></rect>
+                    <text x="280" y="186" text-anchor="middle" fill="#E2E2E9" font-family="Red Hat Mono, monospace" font-size="11" font-weight="600">NVLINK 6th-GEN SWITCH FABRIC</text>
+                    <text x="280" y="203" text-anchor="middle" fill="#AAABB1" font-family="Red Hat Mono, monospace" font-size="10">ALL-TO-ALL 72-GPU COHERENT MESH</text>
+                  </g>
+
+                  <!-- Lower Compute Trays -->
+                  <g id="layer-compute-lower">
+                    <rect x="170" y="230" width="220" height="14" rx="2" fill="#1E2025" stroke="#2E3036"></rect>
+                    <rect x="170" y="248" width="220" height="14" rx="2" fill="#1E2025" stroke="#2E3036"></rect>
+                    <rect x="170" y="266" width="220" height="14" rx="2" fill="#1E2025" stroke="#2E3036"></rect>
+                    <rect x="170" y="284" width="220" height="14" rx="2" fill="#1E2025" stroke="#2E3036"></rect>
+                    <rect x="170" y="302" width="220" height="14" rx="2" fill="#1E2025" stroke="#2E3036"></rect>
+                    <rect x="170" y="320" width="220" height="14" rx="2" fill="#1E2025" stroke="#2E3036"></rect>
+
+                    <circle cx="182" cy="237" r="2.5" fill="#D92323" class="anim-node" style="animation-delay: 0.2s; transform-box: fill-box; transform-origin: center;"></circle>
+                    <circle cx="182" cy="255" r="2.5" fill="#D92323" class="anim-node" style="animation-delay: 0.5s; transform-box: fill-box; transform-origin: center;"></circle>
+                    <circle cx="182" cy="273" r="2.5" fill="#D92323" class="anim-node" style="animation-delay: 0.8s; transform-box: fill-box; transform-origin: center;"></circle>
+                    <circle cx="182" cy="291" r="2.5" fill="#D92323" class="anim-node" style="animation-delay: 1.1s; transform-box: fill-box; transform-origin: center;"></circle>
+                    <circle cx="182" cy="309" r="2.5" fill="#D92323" class="anim-node" style="animation-delay: 1.4s; transform-box: fill-box; transform-origin: center;"></circle>
+                    <circle cx="182" cy="327" r="2.5" fill="#D92323" class="anim-node" style="animation-delay: 1.7s; transform-box: fill-box; transform-origin: center;"></circle>
+                  </g>
+
+                  <!-- Bottom Power & CDU Distribution Unit -->
+                  <rect x="170" y="342" width="220" height="18" rx="2" fill="#282A2F" stroke="#45474C"></rect>
+                  <text x="280" y="355" text-anchor="middle" fill="#AAABB1" font-family="Red Hat Mono, monospace" font-size="9">REDUNDANT POWER SHELF &amp; CDU MANIFOLD</text>
+
+                  <!-- High-Speed Optical Interconnect Flow Lines -->
+                  <g id="layer-optical">
+                    <path d="M 220 51 L 220 160" stroke="#D92323" stroke-width="2" class="anim-optical"></path>
+                    <path d="M 260 51 L 260 160" stroke="#E2E2E9" stroke-width="1.5" class="anim-optical" style="animation-delay: 0.4s;"></path>
+                    <path d="M 300 51 L 300 160" stroke="#D92323" stroke-width="2" class="anim-optical" style="animation-delay: 0.8s;"></path>
+                    <path d="M 340 51 L 340 160" stroke="#E2E2E9" stroke-width="1.5" class="anim-optical" style="animation-delay: 1.2s;"></path>
+
+                    <path d="M 220 327 L 220 218" stroke="#D92323" stroke-width="2" class="anim-optical" style="animation-delay: 0.2s;"></path>
+                    <path d="M 260 327 L 260 218" stroke="#E2E2E9" stroke-width="1.5" class="anim-optical" style="animation-delay: 0.6s;"></path>
+                    <path d="M 300 327 L 300 218" stroke="#D92323" stroke-width="2" class="anim-optical" style="animation-delay: 1.0s;"></path>
+                    <path d="M 340 327 L 340 218" stroke="#E2E2E9" stroke-width="1.5" class="anim-optical" style="animation-delay: 1.4s;"></path>
+                  </g>
+
+                  <!-- External Callout Annotations -->
+                  <g fill="#AAABB1" font-family="Red Hat Mono, monospace" font-size="10">
+                    <line x1="88" y1="88" x2="148" y2="88" stroke="#45474C" stroke-dasharray="2 2"></line>
+                    <text x="16" y="84">COOLANT</text>
+                    <text x="16" y="96" fill="#E2E2E9">SUPPLY</text>
+
+                    <line x1="412" y1="189" x2="460" y2="189" stroke="#D92323" stroke-dasharray="2 2"></line>
+                    <text x="466" y="185" fill="#FFB4AB">NVLINK</text>
+                    <text x="466" y="197" fill="#E2E2E9">260 TB/s</text>
+
+                    <line x1="412" y1="300" x2="460" y2="300" stroke="#45474C" stroke-dasharray="2 2"></line>
+                    <text x="466" y="296">THERMAL</text>
+                    <text x="466" y="308" fill="#E2E2E9">RETURN</text>
+                  </g>
+                </svg>
+              </div>
+
+              <!-- Interactive Status Footer -->
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm text-dark-on-surface-variant">
+                <span id="sim-description" class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">
+                  顯示完整機櫃：18 組運算節點托盤、NVLink 交換矩陣與雙側液冷歧管即時運作狀態。
+                </span>
+                <span class="font-mono text-mono-md text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-md">PUE &lt; 1.12</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 2. Core Highlights & Technical Summary (Clean White) -->
+      <section id="nvl72-highlights" class="bg-light-surface-container-lowest py-section-md lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-[1344px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+            <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+              <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">RACK-SCALE ENGINEERING</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                為 Vera Rubin NVL72 打造的<br>高密度運算與散熱核心
+              </h2>
+            </div>
+            <p class="lg:col-span-5 font-body text-body-md text-light-outline text-pretty" data-design-text-token="body-md">
+              從單一運算節點到整櫃 L12 預先組裝與燒機驗證，Ingrasys 協助企業將次世代 AI 叢集的部署週期大幅縮短。
+            </p>
+          </div>
+
+          <!-- 3-Column Technical Summary Cards -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded bg-light-surface-container-lowest border border-light-outline-variant">
+              <header class="flex flex-col gap-gutter-sm">
+                <div class="w-10 h-10 rounded-sm bg-light-surface-container flex items-center justify-center text-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">memory</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">高密度運算架構</h3>
+                <p class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">72 GPUs · Single Domain</p>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-light-outline text-pretty" data-design-text-token="body-md">
+                  將 72 顆 Rubin GPU 與 Vera CPU 整合於單一機櫃運算域，消除跨機櫃通訊瓶頸，支援兆級參數模型訓練。
+                </p>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded bg-light-surface-container-lowest border border-light-outline-variant">
+              <header class="flex flex-col gap-gutter-sm">
+                <div class="w-10 h-10 rounded-sm bg-light-surface-container flex items-center justify-center text-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">water_drop</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Direct-to-Chip 全液冷散熱</h3>
+                <p class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">130kW+ Thermal Capacity</p>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-light-outline text-pretty" data-design-text-token="body-md">
+                  自研冷板、無滴漏快接頭與高冗餘 CDU 分配單元，有效壓低資料中心 PUE 並確保滿載穩定運行。
+                </p>
+              </div>
+            </article>
+
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded bg-light-surface-container-lowest border border-light-outline-variant">
+              <header class="flex flex-col gap-gutter-sm">
+                <div class="w-10 h-10 rounded-sm bg-light-surface-container flex items-center justify-center text-light-primary">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">hub</span>
+                </div>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">L12 機櫃級整合與驗證</h3>
+                <p class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">Plug-and-Play Delivery</p>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-light-outline text-pretty" data-design-text-token="body-md">
+                  出廠前完成光纖佈線、液冷壓力測試與全負載系統燒機，抵達機房即可快速上線投產。
+                </p>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 3. Solutions & Products Categories (Light Cool Gray) -->
+      <section id="solutions" class="bg-light-surface-container-low py-section-md lg:py-section-lg border-b border-light-outline-variant">
+        <div id="products" class="max-w-[1344px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">SOLUTIONS &amp; PRODUCTS</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                企業級解決方案與產品線
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-light-outline max-w-md text-pretty" data-design-text-token="body-md">
+              涵蓋 AI 算力叢集、液冷系統、高密度儲存與雲端機櫃的完整基礎設施組合。
+            </p>
+          </div>
+
+          <!-- 4-Column Solution Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-xl rounded bg-light-surface-container-lowest border border-light-outline-variant">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">AI COMPUTE</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">機櫃級 AI 超算系統</h3>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-light-outline text-pretty" data-design-text-token="body-md">
+                  支援 NVIDIA MGX 與 Vera Rubin NVL72 架構，專為大規模生成式 AI 訓練打造。
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant">
+                <a href="products.html?category=compute" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">查看產品規格</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-xl rounded bg-light-surface-container-lowest border border-light-outline-variant">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">LIQUID COOLING</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">液冷散熱與 CDU</h3>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-light-outline text-pretty" data-design-text-token="body-md">
+                  機櫃內置及排級 Liquid-to-Liquid CDU，提供高可靠性熱交換與即時漏液監測。
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant">
+                <a href="solutions.html?layer=cooling" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">探索散熱方案</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-xl rounded bg-light-surface-container-lowest border border-light-outline-variant">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">HIGH-SPEED STORAGE</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">高吞吐儲存伺服器</h3>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-light-outline text-pretty" data-design-text-token="body-md">
+                  PCIe Gen5 / Gen6 NVMe 全快閃儲存平台，消除 AI 訓練資料管線的 I/O 延遲。
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant">
+                <a href="products.html?category=storage" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">了解儲存架構</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- COMPONENT: card-action -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between gap-gutter-lg p-gutter-xl rounded bg-light-surface-container-lowest border border-light-outline-variant">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">CLOUD RACKS</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">超大規模雲端機櫃</h3>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-light-outline text-pretty" data-design-text-token="body-md">
+                  符合 OCP 標準的模組化計算與電源架構，滿足全球雲端服務商客製化需求。
+                </p>
+              </div>
+              <footer class="pt-gutter-sm border-t border-light-outline-variant">
+                <a href="contact.html?topic=storage" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                  <span data-design-text-token="label-lg">客製化諮詢</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 4. Global Manufacturing & Delivery Strength (Dark Carbon Band) -->
+      <section id="manufacturing" class="bg-dark-surface text-dark-on-surface py-section-md lg:py-section-lg border-b border-dark-outline-variant">
+        <div class="max-w-[1344px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <span class="font-mono text-mono-md text-dark-primary" data-design-text-token="mono-md">GLOBAL MANUFACTURING</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+              跨洲智慧製造與<br>大規模機櫃交付實力
+            </h2>
+            <p class="font-body text-body-md text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-md">
+              結合亞太、北美與歐洲製造基地的自動化 SMT 產線與液冷專用測試中心，Ingrasys 具備從關鍵零組件到整櫃系統的垂直整合能力，確保全球供應鏈韌性。
+            </p>
+
+            <div class="grid grid-cols-2 gap-gutter-lg pt-gutter-md border-t border-dark-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-headline-md text-dark-on-surface tabular-nums" data-design-text-token="headline-md">10+</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">全球製造與系統整合據點</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-headline-md text-dark-primary tabular-nums" data-design-text-token="headline-md">100%</span>
+                <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">液冷機櫃出廠前滿載燒機</span>
+              </div>
+            </div>
+
+            <div class="pt-gutter-xs">
+              <a href="manufacturing.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-dark-primary hover:underline">
+                <span data-design-text-token="label-lg">探索全球製造基地</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <figure class="rounded overflow-hidden border border-dark-outline-variant bg-dark-surface-container">
+              <img src="assets/images/manufacturing_automation.jpg" alt="Ingrasys 自動化伺服器與液冷機櫃組裝產線" class="w-full h-56 object-cover">
+              <figcaption class="p-gutter-md font-mono text-mono-md text-dark-on-surface-variant" data-design-text-token="mono-md">
+                AUTOMATED L11/L12 ASSEMBLY
+              </figcaption>
+            </figure>
+            <figure class="rounded overflow-hidden border border-dark-outline-variant bg-dark-surface-container">
+              <img src="assets/images/datacenter_rack_aisle.jpg" alt="超大規模資料中心高密度液冷機櫃部署走道" class="w-full h-56 object-cover">
+              <figcaption class="p-gutter-md font-mono text-mono-md text-dark-on-surface-variant" data-design-text-token="mono-md">
+                HYPERSCALE RACK DEPLOYMENT
+              </figcaption>
+            </figure>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 5. Latest News & Enterprise Contact Entry (Clean White) -->
+      <section id="news" class="bg-light-surface-container-lowest py-section-md lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-[1344px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">LATEST NEWS</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+                最新動態與技術發布
+              </h2>
+            </div>
+            <a href="news.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+              <span data-design-text-token="label-lg">查看所有新聞</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <!-- 3-Column News Cards -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- COMPONENT: card-interactive -->
+            <a href="news.html#article-1" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">2026.11.18</span>
+                <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="title-md">
+                  擴展北美與亞太 AI 液冷產線
+                </h3>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-light-outline text-pretty" data-design-text-token="body-md">
+                  新增多座全液冷機櫃級測試實驗室，全力支援次世代高功耗運算架構交付。
+                </p>
+              </div>
+            </a>
+
+            <!-- COMPONENT: card-interactive -->
+            <a href="news.html#article-2" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">2026.10.29</span>
+                <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="title-md">
+                  發表雙迴路 CDU 散熱模組
+                </h3>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-light-outline text-pretty" data-design-text-token="body-md">
+                  針對單櫃突破 130kW 的運算密度，提供高冗餘流量控制與自動化漏液隔離機制。
+                </p>
+              </div>
+            </a>
+
+            <!-- COMPONENT: card-interactive -->
+            <a href="news.html#article-3" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">2026.09.14</span>
+                <h3 class="font-headline text-title-md text-light-on-surface group-hover:text-light-primary transition-colors duration-state-change" data-design-text-token="title-md">
+                  榮獲 OCP 永續架構技術認證
+                </h3>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-light-outline text-pretty" data-design-text-token="body-md">
+                  透過模組化機櫃設計與餘熱回收技術，協助雲端客戶達成碳足跡減量目標。
+                </p>
+              </div>
+            </a>
+          </div>
+
+          <!-- Contact Banner Entry -->
+          <div id="contact" class="mt-gutter-lg rounded-md bg-dark-surface text-dark-on-surface p-gutter-xl lg:p-section-md flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-xl border border-dark-outline-variant">
+            <div class="flex flex-col gap-gutter-sm max-w-2xl">
+              <span class="font-mono text-mono-md text-dark-primary" data-design-text-token="mono-md">CONTACT INGRASYS</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+                準備部署次世代 AI 資料中心？
+              </h2>
+              <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                與我們的機櫃架構與液冷工程團隊聯繫，取得 Vera Rubin NVL72 整合方案與交期評估。
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <!-- COMPONENT: button-with-icon -->
+              <a href="contact.html?topic=nvl72" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-sm bg-dark-primary-container text-dark-on-primary-container hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">預約架構諮詢</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer (Carbon Black Lowest) -->
+    <footer class="bg-dark-surface-container-lowest text-dark-on-surface border-t border-dark-outline-variant">
+      <div class="max-w-[1344px] mx-auto px-gutter-md md:px-page-margin py-section-md flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+          <div class="md:col-span-4 flex flex-col gap-gutter-md">
+            <a href="index.html" class="inline-flex items-center gap-gutter-sm self-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary rounded-sm" aria-label="Ingrasys Home">
+              <svg width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <rect x="2" y="2" width="24" height="24" rx="2" fill="#E2E2E9"></rect>
+                <rect x="7" y="7" width="4" height="14" fill="#111318"></rect>
+                <rect x="13" y="7" width="8" height="4" fill="#D92323"></rect>
+                <rect x="13" y="13" width="8" height="8" fill="#111318"></rect>
+              </svg>
+              <span class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">INGRASYS</span>
+            </a>
+            <p class="font-body text-body-sm text-dark-on-surface-variant max-w-xs text-pretty" data-design-text-token="body-sm">
+              全球領先的 AI 伺服器、液冷散熱系統與超大規模雲端基礎設施製造商。
+            </p>
+          </div>
+
+          <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm text-dark-on-surface" data-design-text-token="label-sm">SOLUTIONS</h3>
+            <a href="solutions.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="body-sm">Vera Rubin NVL72</a>
+            <a href="products.html?category=cooling" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="body-sm">Liquid Cooling</a>
+            <a href="products.html?category=storage" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="body-sm">Cloud Racks</a>
+          </div>
+
+          <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm text-dark-on-surface" data-design-text-token="label-sm">COMPANY</h3>
+            <a href="manufacturing.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="body-sm">Manufacturing</a>
+            <a href="news.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="body-sm">Newsroom</a>
+            <a href="contact.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="body-sm">Contact Us</a>
+          </div>
+
+          <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm text-dark-on-surface" data-design-text-token="label-sm">GLOBAL HEADQUARTERS</h3>
+            <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">
+              台灣桃園市桃園區興華路 12 號
+            </p>
+            <p class="font-mono text-mono-md text-dark-on-surface-variant" data-design-text-token="mono-md">
+              <a href="mailto:contact@ingrasys.com" class="hover:text-dark-on-surface">contact@ingrasys.com</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg border-t border-dark-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+          <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">
+            © 2026 Ingrasys Technology Inc. All rights reserved.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-lg">
+            <a href="#privacy" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="body-sm">隱私權政策</a>
+            <a href="#terms" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="body-sm">使用條款</a>
+            <a href="#compliance" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="body-sm">ESG 與法規聲明</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

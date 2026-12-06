@@ -1,0 +1,81 @@
+/* Ingrasys Precision Infrastructure — Shared Base & Telemetry Styles */
+
+html {
+  scroll-behavior: smooth;
+}
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+body {
+  font-family: "Instrument Sans", "Noto Sans TC", sans-serif;
+}
+
+h1, h2, h3, h4, .font-headline {
+  font-family: "Red Hat Text", "Noto Sans TC", sans-serif;
+}
+
+/* Vera Rubin NVL72 Interactive Rack Telemetry Animations */
+@keyframes opticalFlow {
+  0% { stroke-dashoffset: 48; }
+  100% { stroke-dashoffset: 0; }
+}
+
+@keyframes coolantFlow {
+  0% { stroke-dashoffset: 32; }
+  100% { stroke-dashoffset: 0; }
+}
+
+@keyframes nodePulse {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 1; }
+}
+
+.anim-optical {
+  stroke-dasharray: 8 16;
+  animation: opticalFlow 1.8s linear infinite;
+}
+
+.anim-coolant {
+  stroke-dasharray: 6 10;
+  animation: coolantFlow 2.4s linear infinite;
+}
+
+.anim-node {
+  animation: nodePulse 2.2s ease-in-out infinite;
+}
+
+.sim-paused .anim-optical,
+.sim-paused .anim-coolant,
+.sim-paused .anim-node {
+  animation-play-state: paused;
+}
+
+#layer-optical,
+#layer-thermal,
+#layer-switch-spine {
+  transition: opacity 280ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .anim-optical,
+  .anim-coolant,
+  .anim-node {
+    animation: none;
+  }
+}

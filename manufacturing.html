@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ingrasys 跨洲智慧製造與 L12 機櫃級交付能量：亞太、北美與歐洲製造與系統整合基地及高功率液冷燒機中心。">
+  <title>Manufacturing — Ingrasys Global Smart Manufacturing &amp; L12 Integration</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;family=Red+Hat+Text:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="bg-light-surface-container-lowest text-light-on-surface font-body antialiased selection:bg-light-primary-container selection:text-light-on-primary-container">
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-[1344px] mx-auto px-gutter-md md:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="index.html" class="inline-flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm" aria-label="Ingrasys Home">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="24" height="24" rx="2" fill="#1A1C21"></rect>
+            <rect x="7" y="7" width="4" height="14" fill="#FFFFFF"></rect>
+            <rect x="13" y="7" width="8" height="4" fill="#D92323"></rect>
+            <rect x="13" y="13" width="8" height="8" fill="#FFFFFF"></rect>
+          </svg>
+          <span class="font-headline text-title-lg text-light-on-surface tracking-tight" data-design-text-token="title-lg">INGRASYS</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="solutions.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Solutions</a>
+          <a href="products.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Products</a>
+          <a href="manufacturing.html" aria-current="page" class="font-label text-label-lg text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Manufacturing</a>
+          <a href="news.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">News</a>
+          <a href="contact.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="contact.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-sm bg-light-primary-container text-light-on-primary-container hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">聯絡我們</span>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="開啟導覽選單" aria-expanded="false" aria-controls="mobile-nav-drawer" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-lg">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-md">
+          <a href="solutions.html" class="font-label text-label-lg text-light-on-surface py-gutter-xs" data-design-text-token="label-lg">Solutions</a>
+          <a href="products.html" class="font-label text-label-lg text-light-on-surface py-gutter-xs" data-design-text-token="label-lg">Products</a>
+          <a href="manufacturing.html" aria-current="page" class="font-label text-label-lg text-light-primary py-gutter-xs" data-design-text-token="label-lg">Manufacturing</a>
+          <a href="news.html" class="font-label text-label-lg text-light-on-surface py-gutter-xs" data-design-text-token="label-lg">News</a>
+          <a href="contact.html" class="font-label text-label-lg text-light-on-surface py-gutter-xs" data-design-text-token="label-lg">Contact / 聯絡我們</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. Dark Hero -->
+      <section class="bg-dark-surface text-dark-on-surface border-b border-dark-outline-variant py-section-md lg:py-section-lg">
+        <div class="max-w-[1344px] mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <span class="font-mono text-mono-md text-dark-primary" data-design-text-token="mono-md">GLOBAL SMART MANUFACTURING</span>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance">
+              跨洲智慧製造與<br>L12 機櫃級交付能量
+            </h1>
+            <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              透過高度自動化的 SMT 產線、精密液冷測試實驗室與全球供應鏈佈局，確保每座 Vera Rubin NVL72 機櫃準時、零缺陷交付。
+            </p>
+          </div>
+          <div class="lg:col-span-6">
+            <img src="assets/images/manufacturing_automation.jpg" alt="Ingrasys 智慧自動化製造產線" class="w-full h-80 object-cover rounded border border-dark-outline-variant">
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Global Footprint & Metrics (Clean White) -->
+      <section class="bg-light-surface-container-lowest py-section-md lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-[1344px] mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">GLOBAL FOOTPRINT</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              四大區域製造與系統整合基地
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded bg-light-surface-container-lowest border border-light-outline-variant">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">APAC · TAIWAN</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">台灣桃園研發與製造總部</h3>
+              </header>
+              <p class="font-body text-body-md text-light-outline text-pretty" data-design-text-token="body-md">新世代伺服器 NPI 導入、液冷實驗室與自動化 L11/L12 核心基地。</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded bg-light-surface-container-lowest border border-light-outline-variant">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">NORTH AMERICA</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">北美德州與墨西哥基地</h3>
+              </header>
+              <p class="font-body text-body-md text-light-outline text-pretty" data-design-text-token="body-md">就近服務北美超大規模雲端客戶，大幅縮短整櫃運輸與交付週期。</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded bg-light-surface-container-lowest border border-light-outline-variant">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">EUROPE</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">歐洲捷克與匈牙利基地</h3>
+              </header>
+              <p class="font-body text-body-md text-light-outline text-pretty" data-design-text-token="body-md">支援 EMEA 區域資料中心建置，符合歐盟能源與永續法規要求。</p>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full flex flex-col justify-between gap-gutter-md p-gutter-xl rounded bg-light-surface-container-lowest border border-light-outline-variant">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">QUALITY LAB</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">高功率液冷燒機中心</h3>
+              </header>
+              <p class="font-body text-body-md text-light-outline text-pretty" data-design-text-token="body-md">具備百萬瓦級冰水供應與全自動漏液測試能力，確保出廠零瑕疵。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark-surface-container-lowest text-dark-on-surface border-t border-dark-outline-variant">
+      <div class="max-w-[1344px] mx-auto px-gutter-md md:px-page-margin py-section-md flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+          <div class="md:col-span-4 flex flex-col gap-gutter-md">
+            <a href="index.html" class="inline-flex items-center gap-gutter-sm self-start focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary rounded-sm" aria-label="Ingrasys Home">
+              <svg width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <rect x="2" y="2" width="24" height="24" rx="2" fill="#E2E2E9"></rect>
+                <rect x="7" y="7" width="4" height="14" fill="#111318"></rect>
+                <rect x="13" y="7" width="8" height="4" fill="#D92323"></rect>
+                <rect x="13" y="13" width="8" height="8" fill="#111318"></rect>
+              </svg>
+              <span class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">INGRASYS</span>
+            </a>
+            <p class="font-body text-body-sm text-dark-on-surface-variant max-w-xs text-pretty" data-design-text-token="body-sm">
+              全球領先的 AI 伺服器、液冷散熱系統與超大規模雲端基礎設施製造商。
+            </p>
+          </div>
+          <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm text-dark-on-surface" data-design-text-token="label-sm">SOLUTIONS</h3>
+            <a href="solutions.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="body-sm">Vera Rubin NVL72</a>
+            <a href="products.html?category=cooling" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="body-sm">Liquid Cooling</a>
+            <a href="products.html?category=storage" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="body-sm">Cloud Racks</a>
+          </div>
+          <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm text-dark-on-surface" data-design-text-token="label-sm">COMPANY</h3>
+            <a href="manufacturing.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="body-sm">Manufacturing</a>
+            <a href="news.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="body-sm">Newsroom</a>
+            <a href="contact.html" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="body-sm">Contact Us</a>
+          </div>
+          <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+            <h3 class="font-label text-label-sm text-dark-on-surface" data-design-text-token="label-sm">GLOBAL HEADQUARTERS</h3>
+            <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">台灣桃園市桃園區興華路 12 號</p>
+            <p class="font-mono text-mono-md text-dark-on-surface-variant" data-design-text-token="mono-md">
+              <a href="mailto:contact@ingrasys.com" class="hover:text-dark-on-surface">contact@ingrasys.com</a>
+            </p>
+          </div>
+        </div>
+        <div class="pt-gutter-lg border-t border-dark-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+          <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">© 2026 Ingrasys Technology Inc. All rights reserved.</p>
+          <div class="flex flex-wrap items-center gap-gutter-lg">
+            <a href="#privacy" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="body-sm">隱私權政策</a>
+            <a href="#terms" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="body-sm">使用條款</a>
+            <a href="#compliance" class="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-on-surface" data-design-text-token="body-sm">ESG 與法規聲明</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
